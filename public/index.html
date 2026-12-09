@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel Quest — Platformer</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="game-page">
+  <header class="topbar">
+    <div>
+      <div class="eyebrow">LOCAL ARCADE</div>
+      <h1>Pixel Quest</h1>
+    </div>
+    <div class="status"><span class="dot"></span><span id="connection">Waiting for controller</span></div>
+  </header>
+  <main class="game-wrap">
+    <canvas id="game" width="960" height="540" aria-label="2D platform game"></canvas>
+    <div class="hud">
+      <span>COINS <strong id="coins">0</strong></span>
+      <span>LEVEL <strong>01</strong></span>
+      <span>CONTROLS <strong>PHONE / ARROWS</strong></span>
+    </div>
+    <p class="help">Phone: joystick + JUMP · Laptop: ← → and Space · Press R to restart</p>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/game.js"></script>
+</body>
+</html>

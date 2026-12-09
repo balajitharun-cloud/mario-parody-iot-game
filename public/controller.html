@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Pixel Quest Controller</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="controller-page">
+  <header class="controller-header">
+    <div class="eyebrow">PIXEL QUEST</div>
+    <h1>Game Controller</h1>
+    <div class="status"><span class="dot"></span><span id="connection">Connecting…</span></div>
+  </header>
+  <main class="controller">
+    <section class="control-side">
+      <div class="control-label">MOVE</div>
+      <div id="joystick" class="joystick" aria-label="Virtual joystick">
+        <div class="stick-ring"></div>
+        <div id="stick" class="stick"></div>
+      </div>
+      <div class="hint">Drag the stick left or right</div>
+    </section>
+    <section class="action-side">
+      <div class="control-label">ACTIONS</div>
+      <button id="action" class="action-button action-secondary">ACTION</button>
+      <button id="jump" class="action-button action-primary">JUMP</button>
+      <div class="hint">Hold to jump higher</div>
+    </section>
+  </main>
+  <footer class="controller-footer">Keep your phone and laptop on the same Wi-Fi.</footer>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/controller.js"></script>
+</body>
+</html>
